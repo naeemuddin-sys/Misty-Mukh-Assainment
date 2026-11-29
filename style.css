@@ -320,6 +320,112 @@ body {
 }
 
 
+/* -------------------------
+   Signature section style sart
+------------------------- */
+
+/* .containerr{
+    width: 1040px;
+    height: 687px;
+} */
+
+
+.signature-intro {
+    text-align: center;
+    padding: 40px 0;
+}
+
+.signature-intro small{
+    font-size: 16px;
+    font-weight: bold;
+    color: #fd6e0a;
+}
+
+.signature-intro h2{
+    font-size: 36px;
+    font-weight: bold;
+}
+
+
+.card-container {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    width: 100%;
+    max-width: 450px;
+    max-height: 550px;
+    border: 1px solid #fbd3b6;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.card-hero {
+    background-color: #fff8f5;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-bottom: 1px solid #fbd3b6;
+}
+
+.card-hero img {
+    width: 100%;
+    max-width: 70%;
+    display: block;
+}
+
+.card-content {
+    background-color: white;
+    padding-left: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.card-content h2 {
+    font-size: 20px;
+    font-weight: bold;
+    color: #181818;
+}
+
+.card-content p {
+    line-height: 1.6;
+}
+
+.badge {
+    display: flex;
+    justify-content: flex-end;
+    width: 100%;
+    padding: 10px;
+}
+
+.badge button {
+    background-color: #fd6e0a;
+    padding: 5px 10px;
+    border: none;
+    color: white;
+    border-radius: 15px;
+}
+
+.card-content ul {
+    list-style: none;
+    padding: 0;
+}
+
+.card-content ul li {
+    margin: 8px 0;
+}
+
+.card-content ul li i {
+    color: #fd6e0a;
+    margin-right: 5px;
+}
 
 
 
@@ -331,15 +437,9 @@ body {
 
 
 
-
-
-
-
-
-
-
-
-
+/* -------------------------
+   Signature section style end
+------------------------- */
 
 
 
