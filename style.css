@@ -1,0 +1,447 @@
+
+/* -------------------------
+   Universal CSS
+------------------------- */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #fff8f5;
+    font-family: "Hind Siliguri", sans-serif;
+    font-style: normal;
+}
+
+
+/* -------------------------
+   Shared Style
+------------------------- */
+
+.container {
+    max-width: 85%;
+    margin: 0 auto;
+}
+
+.btn {
+    background-color: #fd6e0a;
+    border-radius: 6px;
+    border: none;
+    padding: 10px 22px;
+    font-weight: 600;
+    font-size: 16px;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+/* .btn:hover {
+    background-color: #d95700;
+    transform: translateY(-2px);
+} */
+
+.btn-outline {
+    color: #fd6e0a;
+    background-color: transparent;
+    border-radius: 6px;
+    padding: 10px 22px;
+    border: 1px solid #fd6e0a;
+    font-weight: bold;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+/* .btn-outline:hover {
+    background-color: #fd6e0a;
+    color: white;
+} */
+
+.orage-color {
+    color: #fd6e0a;
+}
+
+
+/* -------------------------
+   Header Section
+------------------------- */
+
+.header-container {
+    background:
+        url("./images/mistimukh-vertical.svg"),
+        url("./images/header_bg.png");
+
+    background-repeat: no-repeat;
+    background-position: left center, right bottom;
+    background-size: 100px, 900px;
+
+    min-height: 100vh;
+}
+
+
+/* -------------------------
+   Navigation Start
+------------------------- */
+
+.nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    border-bottom: 1px solid #fdc8a2;
+
+    padding: 18px 0;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.logo h1 {
+    font-size: 28px;
+    font-weight: 700;
+}
+
+.fa-mug-hot {
+    color: #fd6e0a;
+    font-size: 30px;
+}
+
+.menu {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.menu li {
+    list-style: none;
+}
+
+.menu li a {
+    text-decoration: none;
+    color: #181818;
+    font-weight: 600;
+    font-size: 16px;
+    transition: 0.3s ease;
+}
+
+/* .menu li a:hover {
+    color: #fd6e0a;
+} */
+
+
+/* -------------------------
+   Navigation End
+------------------------- */
+
+
+/* -------------------------
+   Banner Section Start
+------------------------- */
+
+.banner-container {
+    min-height: calc(100vh - 50px);
+    display: flex;
+    align-items: center;
+    border-bottom: 1px solid #fdc8a2;
+}
+
+.banner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.banner-content {
+    width: 50%;
+}
+
+.banner-hero {
+    width: 50%;
+}
+
+.banner-hero img {
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+.banner-content small {
+    display: inline-block;
+    font-size: 18px;
+    margin-bottom: 11px;
+    font-weight: bold;
+}
+
+.banner-content h2 {
+    font-size: 52px;
+    font-weight: 900;
+    margin-top: 12px;
+    line-height: 1.2;
+}
+
+.banner-content p {
+    color: #666666;
+    font-size: 17px;
+    line-height: 1.8;
+    margin-top: 15px;
+}
+
+.btn2 {
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+    flex-wrap: wrap;
+}
+
+
+/* -------------------------
+   Banner Section End
+------------------------- */
+
+
+/* -------------------------
+   History section style
+------------------------- */
+/* .history{
+    height: 560px;
+    width: 1140;
+} */
+
+
+.history-intro{
+    text-align: center;
+    margin-bottom: 40px;
+
+}
+
+.history-intro small{
+    font-weight: bold;
+    font-size: 16px;
+}
+
+.history-intro h1{
+    font-size: 35px;
+    font-weight: bold;
+    color: #181818;
+}
+.history-container{
+    padding: 60px 0;
+}
+
+
+
+.history-content{
+    background-color: white;
+    padding: 50px 60px;
+    border: 1px solid #ffe5d9;
+    border-radius: 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.history-content-overview{
+    width: 65%;
+    display: flex;
+    flex-direction: column;
+    /* gap: 13px; */
+    padding-right: 50px;
+    justify-content: space-between;
+}
+
+.history-content-overview h2{
+    font-size: 28px;
+    font-weight: bold;
+    line-height: 50px;
+    margin-bottom: 13px;
+}
+
+.history-content-overview p{
+    font-size: 17px;
+    color: #181818;
+    line-height: 30px;
+    /* margin-bottom: 20px; */
+}
+
+.history-overview-desc1{
+    margin-bottom: 14px;
+}
+
+.history-overview-desc2{
+    margin-bottom: 24px;
+}
+
+
+
+.history-content-feature{
+    width: 35%;
+}
+
+
+.history-content-feature{
+    display: flex;
+    flex-direction: column;
+    /* justify-content: center;
+    align-items: center; */
+    gap: 15px ;
+}
+
+
+.feature-card{
+    background-color: #fff8f5;
+    border: 1px solid #ffe8dc;
+    padding: 10px;
+    border-radius: 8px;
+    align-items: center;
+    /* justify-content: space-between; */
+    gap: 15px;
+    display: flex;
+}
+
+
+.feature-card-hero{
+    background-color: #ffe8dc;
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* -------------------------
+   Banner Section End
+------------------------- */
+
+
+/* -------------------------
+   Responsive Design
+------------------------- */
+
+/* @media screen and (max-width: 992px) {
+
+    .container {
+        max-width: 90%;
+    }
+
+    .nav {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .menu {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .banner-content h2 {
+        font-size: 40px;
+    }
+
+    .header-container {
+        background-size: 70px, 650px;
+    }
+}
+
+
+@media screen and (max-width: 768px) {
+
+    .banner {
+        flex-direction: column;
+        padding: 40px 0;
+    }
+
+    .banner-content,
+    .banner-hero {
+        width: 100%;
+    }
+
+    .banner-content h2 {
+        font-size: 35px;
+        line-height: 1.4;
+    }
+
+    .banner-content p {
+        font-size: 16px;
+    }
+
+    .banner-hero {
+        margin-top: 25px;
+    }
+
+    .header-container {
+        background-size: 50px, 400px;
+    }
+
+}
+
+
+@media screen and (max-width: 480px) {
+
+    .logo h1 {
+        font-size: 24px;
+    }
+
+    .menu {
+        gap: 10px;
+    }
+
+    .menu li a {
+        font-size: 14px;
+    }
+
+    .banner-content h2 {
+        font-size: 30px;
+    }
+
+    .btn2 {
+        flex-direction: column;
+    }
+
+} */
