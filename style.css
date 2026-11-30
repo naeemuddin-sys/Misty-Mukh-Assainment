@@ -27,6 +27,7 @@ body {
 .container {
     max-width: 85%;
     margin: 0 auto;
+    width: 100%;
 
 }
 
@@ -42,10 +43,10 @@ body {
     transition: 0.3s ease;
 }
 
-/* .btn:hover {
+.btn:hover {
     background-color: #d95700;
     transform: translateY(-2px);
-} */
+}
 
 .btn-outline {
     color: #fd6e0a;
@@ -59,10 +60,10 @@ body {
     transition: 0.3s ease;
 }
 
-/* .btn-outline:hover {
+.btn-outline:hover {
     background-color: #fd6e0a;
     color: white;
-} */
+}
 
 .orage-color {
     color: #fd6e0a;
@@ -134,9 +135,9 @@ body {
     transition: 0.3s ease;
 }
 
-/* .menu li a:hover {
+.menu li a:hover {
     color: #fd6e0a;
-} */
+}
 
 
 /* -------------------------
@@ -619,6 +620,7 @@ body {
     font-size: 35px;
     font-weight: bold;
     color: #181818;
+
 }
 
 .package-chart {
@@ -709,13 +711,443 @@ s{
 
 
 /* -------------------------
-   Banner Section End
+  booking-section  End
 ------------------------- */
+
+
+
+
+/* Main Section */
+.booking-section {
+    /* width: 100%;
+    min-height: 100vh; */
+    padding: 30px 15px 45px;
+
+}
+
+/* Heading */
+.booking-heading {
+    text-align: center;
+    margin-bottom: 25px;
+    margin-top: 80px;
+}
+
+.booking-heading span {
+    color: #ff6500;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.booking-heading h1 {
+    font-size: 35px;
+    font-weight: bold;
+    margin-top: 5px;
+}
+
+/* Main Container */
+.booking-container {
+    max-width: 80%;
+    max-height: 100%;
+    width: 100%;
+    margin: auto;
+    background: #fff;
+    border: 1px solid #ffe2d5;
+    border-radius: 9px;
+    padding: 38px 30px 29px;
+    box-shadow: 0 5px 18px rgba(255, 101, 0, 0.06);
+}
+
+/* Fieldset */
+fieldset {
+    border: 1px solid #ffe3d8;
+    border-radius: 5px;
+    padding: 15px 14px 25px;
+    margin-bottom: 22px;
+
+}
+
+legend {
+    color: #ff6500;
+    font-size: 18px;
+    font-weight: bold;
+    padding: 0 8px;
+}
+
+legend i {
+    margin-right: 5px;
+}
+
+/* Form Grid */
+.form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px 12px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 0;
+}
+
+.form-group label {
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 6px;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    border: 1px solid #e4e5e9;
+    border-radius: 5px;
+    padding: 9px 10px;
+    font-size: 15px;
+    outline: none;
+    background: #fff;
+    color: #333;
+}
+
+.form-group input,
+.form-group select {
+    height: 50px;
+}
+
+/* .form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: #ff6500;
+    box-shadow: 0 0 4px rgba(255, 101, 0, 0.15);
+} */
+
+/* Booking Grid */
+.booking-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 12px;
+}
+
+/* Radio Options */
+.preference-group {
+    margin-top: 10px;
+}
+
+.preference-group label {
+    display: block;
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.radio-options {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px 24px;
+}
+
+.radio-options label {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.radio-options input {
+    accent-color: #1677ff;
+    cursor: pointer;
+}
+
+Textarea
+.note-group {
+    margin-bottom: 15px;
+}
+
+.note-group textarea {
+    resize: vertical;
+    min-height: 63px;
+    padding: 10px;
+
+}
+
+/* Submit Button */
+.submit-btn {
+    width: 100%;
+    height: 55px;
+    background: #ff6500;
+    border: none;
+    border-radius: 5px;
+    color: #fff;
+    font-size: 18px;
+    font-weight: 600;
+    margin-top: 10px;
+}
+
+.submit-btn i {
+    margin-right: 5px;
+}
+
+/* .submit-btn:hover {
+    background: #e95700;
+    box-shadow: 0 4px 12px rgba(255, 101, 0, 0.2);
+    transform: translateY(-1px);
+} */
+
+
+
+
+
+
+
 
 
 /* -------------------------
-   Responsive Design
+  booking-section  End
 ------------------------- */
+
+/* -------------------------
+  video&map-section  start
+------------------------- */
+
+
+
+.video-location-cotainer {
+    text-align: center;
+    margin-bottom: 25px;
+    margin-top: 90px;
+}
+
+.video-location-intro span {
+    color: #ff6500;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.video-location-intro h1 {
+    font-size: 40px;
+    font-weight: bold;
+    margin-top: 5px;
+}
+
+
+.video-location-content{
+
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    margin:50px 40px  60px;
+
+} 
+
+
+.video-location-video{
+    background-color: white;
+    border-radius: 12px;
+    padding: 24px 24px;
+    width: 50%;
+    border: 1px solid #ffe2d5;
+}
+
+
+
+.video-location-map{
+    background-color: white;
+    border-radius: 12px;
+    padding: 24px 24px;
+    width: 50%;
+    border: 1px solid #ffe2d5;
+}
+
+
+.fa-circle-play{
+    color: #fd6e0a;
+}
+.fa-location-dot{
+    color: #fd6e0a;
+}
+
+
+.video-location-video h4{
+    text-align: left;
+    margin-bottom: 10px;
+    font-size: 18px;
+    font-weight: bold;
+
+}
+
+.video-location-map h4{
+    text-align: left;
+    margin-bottom: 10px;
+    font-size: 18px;
+    font-weight: bold;
+
+}
+
+
+.video-location-video iframe {
+    width: 100%;
+    height: 450px;
+    border-radius: 8px;
+
+}
+
+.video-location-map iframe {
+    width: 100%;
+    height: 450px;
+    border-radius: 8px;
+
+}
+
+
+
+
+
+
+/* -------------------------
+  video&map-section  end
+------------------------- */
+
+
+
+
+/* -------------------------
+  footer-section  sart
+------------------------- */
+
+
+.footer-cotainer{
+    background-color: #181818;
+    padding: 60px 70px 30px;
+
+}
+
+
+.footer-cotainer-intro{
+    display: flex;
+    padding: 30px 60px;
+    justify-content: space-between;
+
+}
+
+.footer-cotainer-intro-content{
+    width: 330px;
+    height: 185px;
+
+}
+
+.footer-cotainer-intro-content h2{
+    font-size: 25px;
+    font-weight: bold;
+    color: white;
+    margin-bottom: 10px;
+}
+
+.footer-cotainer-intro-content p {
+    font-size: 15px;
+    color: #9CA3AF;
+    margin-bottom: 15px;
+
+}
+
+
+.footer-cotainer-intro-icon{
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+}
+
+.footer-cotainer-intro-icon i{
+    width: 40px;
+    height: 40px;
+    background: #333;
+    color: #fff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+
+.footer-cotainer-intro-content2{
+    gap: 7px;
+    width: 330px;
+    height: 185px;
+}
+
+
+.footer-cotainer-intro-content2 h3{
+    font-size: 18px;
+    font-weight: bold;
+    color: white;
+
+}
+
+.footer-cotainer-intro-content2 p{
+    font-size: 18px;
+    font-weight: bold;
+    color: #D1D5DB;
+
+}
+.footer-cotainer-intro-content2 h2{
+    font-size: 16px;
+    font-weight: bold;
+    color: #FD6E0A;
+}
+
+
+.footer-cotainer-intro-content3{
+    height: 185px;
+    width: 330px;
+
+}
+
+.footer-cotainer-intro-content3 h3{
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+
+}
+
+
+.footer-cotainer-intro-content3 p{
+    color: #D1D5DB;
+    font-size: 18px;
+    font-weight: bold;
+
+}
+
+.footer-cotainer-intro-content3 .fa-solid {
+    color: #FD6E0A;
+}
+
+
+.footer-last-content{
+    color: #9CA3AF;
+    font-size: 14px;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    border-top: 1px solid #323232;
+    padding-top: 20px;
+}
+
+
+
+
+
+
+/* -------------------------
+ footer-section  end
+------------------------- */
+
+
+
+
+
+
+
 
 /* @media screen and (max-width: 992px) {
 
